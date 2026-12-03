@@ -1,81 +1,78 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Привет!%20Я%20StigMary&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Python%20Разработчик%20%7C%20Энтузиаст%20Автоматизации&descAlignY=55&descAlign=50" alt="Header" />
+  <img src="./assets/header-ru.svg" alt="KJZNNetX Баннер" width="100%" />
 </div>
 
 <div align="center">
-  <p><a href="README.md">🇬🇧 English Version</a></p>
-</div>
-
-<div align="center">
-  <a href="https://github.com/StigMary">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0A84FF&center=true&vCenter=true&width=435&lines=Создаю+Telegram-ботов...;Разрабатываю+iOS+утилиты...;Автоматизирую+инфраструктуру..." alt="Typing SVG" />
+  <p>
+    <a href="./README.md"><img src="https://img.shields.io/badge/Language-English-0ea5e9?style=for-the-badge" alt="English Version" /></a>
+    <img src="https://komarev.com/ghpvc/?username=KJZNNetX&color=1e293b&style=for-the-badge&label=ПРОСМОТРЫ" alt="Profile Views" />
+  </p>
+  <a href="https://github.com/KJZNNetX">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=mTLS+Node-Agents+%D0%B8+Telegram+Mini+Apps;Hardening+Linux-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BE%D0%B2+%D0%B8+%D1%82%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D0%B5%D0%B9;%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F+%D0%B8%D0%BD%D1%84%D1%80%D0%B0%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B+%D0%BD%D0%B0+Python" alt="Typing SVG" />
   </a>
 </div>
 
-## 👋 Обо мне
+---
 
-Привет! Я Александр. Сетевой инженер, который очень любит Python и автоматизацию.
+### ⚡ О профиле
 
-Мне нравится, когда сложные системы работают как часы, а скучная рутина делается сама собой. От настройки защищенного доступа (WireGuard, Xray) до написания удобных Telegram-ботов — я просто люблю создавать полезные и стабильные инструменты.
+Сетевой инженер и Python-разработчик. Проектирую **отказоустойчивую инфраструктуру**, **защищённые туннели** и **инструменты автоматизации**.  
+Главный принцип: минимум поверхности атаки, предсказуемая архитектура и стабильная работа в проде — от ядерного шейпера трафика (`tc`) и mTLS-агентов до Telegram Mini Apps.
 
-**Чем я увлекаюсь сейчас:**
-- Улучшаю свой домашний мини-сервер
-- Изучаю Ansible и Kubernetes, чтобы развиваться в сторону SRE
-- Пишу код для души (например, могу собрать рабочее iOS-приложение прямо на айфоне через Pythonista)
-
-**Мой подход к работе:**
-Хороший код и архитектура должны быть понятными и пережить дебаг в 3 часа ночи. Никаких костылей — только надежность.
-
-Открыт к интересным задачам, фрилансу и предложениям в сфере сетей и SRE!
+* 🔐 **Безопасность по умолчанию:** `systemd`-сервисы с минимальными правами, mTLS node-агенты вместо открытого SSH, шифрованные бэкапы, строгий firewall (`ufw` / `nftables`).
+* 🌐 **Сети и туннелирование:** мультисерверные связки `AmneziaWG`, `WireGuard`, `Xray Reality / Dokodemo`, Cloudflare Tunnels и клиентский QoS.
+* 📱 **Прикладная разработка:** панели управления на FastAPI, Telegram-боты, а также мобильные утилиты для iOS (Pythonista).
 
 ---
 
-## 🛠️ Стек и Технологии
+### 🛠️ Основной стек
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Telegram_Bots-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bots" />
-  <img src="https://img.shields.io/badge/iOS_Pythonista-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS Pythonista" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Telegram_Mini_Apps-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Mini Apps" />
+  <img src="https://img.shields.io/badge/AmneziaWG_%2F_WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard" />
+  <img src="https://img.shields.io/badge/Linux_%26_systemd-0F172A?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/WireGuard-881798?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</div>
-
-<br>
-
----
-
-## 🌟 Топ-Проекты
-
-### 🛡️ [Bot-Amnezia-WG](https://github.com/StigMary/Bot-Amnezia-WG)
-Многофункциональный Telegram-бот для безопасного управления VPN-сервером на базе AmneziaVPN / WireGuard. Включает кабинет клиента, админ-панель, систему тикетов (Helpdesk), биллинг и поддержку нескольких устройств на пользователя.
-
-### 📷 [PhotoReport-Pythonista](https://github.com/StigMary/PhotoReport-Pythonista)
-Нативное мобильное iOS-приложение для создания структурированных фотоотчетов. Написано полностью на Pythonista 3. Поддерживает автоматическое добавление водяных знаков с датой/временем, управление объектами и экспорт отчетов в ZIP в один клик.
-
----
-
-## 📊 Статистика GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=StigMary&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&locale=ru" alt="StigMary's GitHub stats" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=StigMary&theme=radical&hide_border=true&background=0D1117&locale=ru" alt="StigMary's GitHub streak" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </div>
 
 ---
 
-## 📫 Связаться и поддержать
+### 🚀 Ключевые проекты
 
-Если мои проекты оказались для вас полезными, или вы просто хотите обсудить идеи — буду рад общению! Вы также можете поддержать развитие моих проектов ☕:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/KJZNNetX/Bot-Amnezia-WG">Bot-Amnezia-WG</a> <code>v1.1.0</code></h3>
+      <p>Мультисерверная панель управления VPN (<b>AmneziaWG</b>, <b>Xray</b>, <b>WireGuard</b>) с Telegram Mini Apps (Admin CRM и клиентский кабинет), аппаратным QoS, шифрованными бэкапами и быстрыми mTLS node-агентами.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>mTLS</code> · <code>AGPL-3.0</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📷 <a href="https://github.com/KJZNNetX/PhotoReport-Pythonista">PhotoReport-Pythonista</a></h3>
+      <p>Автономное мобильное iOS-приложение на базе <b>Pythonista 3</b> для подготовки технических фотоотчётов с автоматическими водяными знаками, структурой объектов и экспортом в ZIP.</p>
+      <p><code>Python</code> · <code>iOS Pythonista</code> · <code>Mobile UI</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 Активность
 
 <div align="center">
-  <a href="https://t.me/kjznnetx"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://boosty.to/kjznnetx/donate"><img src="https://img.shields.io/badge/Boosty-Поддержать-orange?style=for-the-badge" alt="Boosty" /></a>
-  <a href="https://app.tonkeeper.com/transfer/UQCGEByMVxefI4hpLvoCOuvaS9EbDPC0d-wPzMCuBql9DFJW"><img src="https://img.shields.io/badge/TON-Перевод-0098EA?style=for-the-badge&logo=telegram" alt="TON" /></a>
+  <img src="https://streak-stats.demolab.com?user=KJZNNetX&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&locale=ru" alt="KJZNNetX Streak Stats" />
 </div>
 
+---
+
+### 📫 Контакты и поддержка
+
 <div align="center">
-  <p><i>"Код — это поэзия."</i></p>
+  <a href="https://t.me/kjznnetx"><img src="https://img.shields.io/badge/Telegram-@kjznnetx-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://boosty.to/kjznnetx/donate"><img src="https://img.shields.io/badge/Boosty-Поддержать-F15F2C?style=for-the-badge&logo=boosty&logoColor=white" alt="Boosty" /></a>
+  <a href="https://app.tonkeeper.com/transfer/UQCGEByMVxefI4hpLvoCOuvaS9EbDPC0d-wPzMCuBql9DFJW"><img src="https://img.shields.io/badge/TON-Перевод-0098EA?style=for-the-badge&logo=ton&logoColor=white" alt="TON" /></a>
 </div>
+
+<p align="center"><sub>Чистая архитектура, минимальная поверхность атаки, ноль костылей.</sub></p>

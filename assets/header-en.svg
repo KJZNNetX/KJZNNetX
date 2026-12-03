@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="KJZNNetX — Network Engineering and SRE Automation">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111c33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="898" height="218" x="1" y="1" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="2"/>
+  <rect width="898" height="218" x="1" y="1" rx="18" fill="url(#grid)"/>
+  <rect width="898" height="218" x="1" y="1" rx="18" fill="url(#glow1)"/>
+  <rect width="898" height="218" x="1" y="1" rx="18" fill="url(#glow2)"/>
+
+  <!-- Decorative network topology on the right -->
+  <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <line x1="660" y1="62" x2="735" y2="105"/>
+    <line x1="735" y1="105" x2="825" y2="58"/>
+    <line x1="735" y1="105" x2="815" y2="155"/>
+    <line x1="660" y1="62" x2="645" y2="148"/>
+    <line x1="645" y1="148" x2="735" y2="105"/>
+    <line x1="645" y1="148" x2="815" y2="155"/>
+    <line x1="825" y1="58" x2="815" y2="155"/>
+  </g>
+  <g>
+    <circle cx="735" cy="105" r="8" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="735" cy="105" r="3" fill="#38bdf8"/>
+    <circle cx="660" cy="62" r="5" fill="#0f172a" stroke="#818cf8" stroke-width="2"/>
+    <circle cx="825" cy="58" r="5" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="645" cy="148" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="815" cy="155" r="6" fill="#0f172a" stroke="#818cf8" stroke-width="2"/>
+  </g>
+
+  <!-- Pill badge -->
+  <rect x="48" y="42" width="218" height="26" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <circle cx="64" cy="55" r="4" fill="#22c55e"/>
+  <text x="76" y="59" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">SRE · NETWORK · PYTHON</text>
+
+  <!-- Main Title -->
+  <text x="48" y="122" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5">KJZNNetX</text>
+  <rect x="48" y="136" width="240" height="3.5" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtitle -->
+  <text x="48" y="170" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="500">Secure Tunneling · FastAPI &amp; Telegram Mini Apps · Linux Hardening</text>
+</svg>
